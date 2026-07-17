@@ -1,0 +1,27 @@
+# Ignore Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Ignore archive/compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Ignore PDFs and Word documents
+*.pdf
+*.docx
+*.doc
+
+# Ignore common office/presentation files
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+
+# Ignore OS-generated system files
+Thumbs.db
+Desktop.ini
+.DS_Store
